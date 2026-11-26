@@ -1,4 +1,4 @@
-FROM ccr.ccs.tencentyun.com/webankpartners/alpine-base:v1.0
+FROM public-mirror.nysupport.wiki:8443/wecube/alpine-base:v1.0
 
 ENV BASE_HOME=/app/cmdb
 
